@@ -41,6 +41,7 @@ export const COLLECTION_LINES = [
         label: "Emerald",
         swatch: "#3f7a45",
         front: "/images/products/2d7b5e904.webp",
+        back:  "/images/products/7e2c9b4a1.webp",
       },
       {
         id: "stone",
@@ -61,6 +62,7 @@ export const COLLECTION_LINES = [
         label: "Winter Green",
         swatch: "#1f4d2e",
         front: "/images/products/8f3a1c6d0.webp",
+        back:  "/images/products/4b8d0f6e3.webp",
       },
     ],
   },
