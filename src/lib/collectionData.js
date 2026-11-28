@@ -26,8 +26,8 @@ export const COLLECTION_LINES = [
         id: "espresso",
         label: "Espresso",
         swatch: "#3b2314",
-        front: "/images/products/7c0c46de0-v3.webp",
-        back:  "/images/products/23c56172f-v3.webp",
+        front: "/images/products/7c0c46de0-m.webp",
+        back:  "/images/products/23c56172f-m.webp",
       },
       {
         id: "cognac",
@@ -90,7 +90,7 @@ export const COLLECTION_LINES = [
         label: "Espresso",
         swatch: "#3b2314",
         front: "/images/products/74ed2f359.webp",
-        back:  "/images/products/23c56172f-v3.webp",
+        back:  "/images/products/23c56172f-m.webp",
       },
       {
         id: "cognac",
