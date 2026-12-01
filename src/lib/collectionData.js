@@ -6,7 +6,7 @@ export const COLLECTION_LINES = [
   {
     id: "intrecciato",
     category: "woven",
-    name: "The Trellara Portfolio Clutch",
+    name: "Trellara Portfolio Clutch",
     subtitle: "Woven Leather",
     material: "Hand-woven calfskin, trellara technique",
     description:
@@ -69,7 +69,7 @@ export const COLLECTION_LINES = [
   {
     id: "liscio",
     category: "smooth",
-    name: "The Liscio Clutch",
+    name: "Liscio Clutch",
     subtitle: "Smooth Leather",
     material: "Full-grain smooth calfskin",
     description:
@@ -118,7 +118,7 @@ export const COLLECTION_LINES = [
   {
     id: "trellara-flap",
     category: "woven",
-    name: "The Trivette Clutch",
+    name: "Trivette Clutch",
     subtitle: "Woven Leather",
     material: "Hand-woven Italian leather, trellara technique",
     description:
