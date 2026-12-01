@@ -118,7 +118,7 @@ export const COLLECTION_LINES = [
   {
     id: "trellara-flap",
     category: "woven",
-    name: "The Trivette Clutch in Trellara weave",
+    name: "The Trivette Clutch",
     subtitle: "Woven Leather",
     material: "Hand-woven Italian leather, trellara technique",
     description:
