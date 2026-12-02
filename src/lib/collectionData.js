@@ -201,6 +201,12 @@ const ALL_LINES = [
         back: "/images/products/76a34201e.webp",
         bottom: "/images/products/b2680f969.webp",
       },
+      {
+        id: "forest-green",
+        label: "Forest Green",
+        swatch: "#3a523d",
+        front: "/images/products/tv-forest-green.webp",
+      },
     ],
   },
 ];
