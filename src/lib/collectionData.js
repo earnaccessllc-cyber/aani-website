@@ -2,7 +2,11 @@
 // To mark a color sold out, add `soldOut: true` to that colorway. The product
 // page then shows "Sold Out", checkout refuses it, and Google is told it is
 // out of stock. Remove the line (or set it to false) when it is back.
-export const COLLECTION_LINES = [
+//
+// To hide a color everywhere (collection, product page, home, sitemap, Google
+// feed, checkout) without deleting it, add `hidden: true` to that colorway.
+// Remove the line to bring it back.
+const ALL_LINES = [
   {
     id: "intrecciato",
     category: "woven",
@@ -25,6 +29,7 @@ export const COLLECTION_LINES = [
       {
         id: "espresso",
         label: "Espresso",
+        hidden: true,
         swatch: "#3b2314",
         front: "/images/products/7c0c46de0-m.webp",
         back:  "/images/products/23c56172f-m.webp",
@@ -88,6 +93,7 @@ export const COLLECTION_LINES = [
       {
         id: "espresso",
         label: "Espresso",
+        hidden: true,
         swatch: "#3b2314",
         front: "/images/products/74ed2f359.webp",
         back:  "/images/products/23c56172f-m.webp",
@@ -194,3 +200,9 @@ export const COLLECTION_LINES = [
     ],
   },
 ];
+
+// Everything else in the site reads this: colorways marked `hidden` are dropped.
+export const COLLECTION_LINES = ALL_LINES.map((line) => ({
+  ...line,
+  colorways: line.colorways.filter((cw) => !cw.hidden),
+}));
