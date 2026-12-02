@@ -25,7 +25,7 @@ const FACTS = [
   { label: "Material", value: "Italian calfskin, naturally dyed" },
   { label: "Making", value: "Made by hand in our atelier, from first cut to final stitch" },
   { label: "Styles", value: "Trellara Portfolio Clutch and Trivette Clutch (hand-woven), and Liscio Clutch (smooth full-grain)" },
-  { label: "Colorways", value: "Noir, Cognac, Emerald, Stone; Trivette Clutch also in Vienna Fog, Cobalt Blue, Vienna Tan, Vienna Olive, Vienna Black, Kelly Green" },
+  { label: "Colorways", value: "Noir, Cognac, Emerald, Stone; Trivette Clutch also in Vienna Fog, Cobalt Blue, Vienna Tan, Vienna Black, Kelly Green" },
   { label: "Price", value: priceRange() },
   { label: "Availability", value: "Limited monthly runs, sold directly at aanimetier.com" },
 ];

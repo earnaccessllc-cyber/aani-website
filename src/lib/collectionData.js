@@ -170,6 +170,7 @@ const ALL_LINES = [
       {
         id: "vienna-olive",
         label: "Vienna Olive",
+        hidden: true,
         swatch: "#56594a",
         front: "/images/products/d886415c0.webp",
       back: "/images/products/2aa5090a1.webp",
