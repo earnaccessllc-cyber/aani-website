@@ -115,6 +115,7 @@ const ALL_LINES = [
       {
         id: "stone",
         label: "Stone",
+        hidden: true,
         swatch: "#a09b93",
         front: "/images/products/1e6d26e8c.webp",
         back:  "/images/products/528e27e9e.webp",
