@@ -196,10 +196,10 @@ const ALL_LINES = [
       {
         id: "emerald",
         label: "Emerald",
-        swatch: "#1e803e",
-        front: "/images/products/ef3760cfc.webp",
-        back: "/images/products/76a34201e.webp",
-        bottom: "/images/products/b2680f969.webp",
+        swatch: "#218f68",
+        front: "/images/products/emerald-front.webp",
+        back: "/images/products/emerald-back.webp",
+        bottom: "/images/products/emerald-bottom.webp",
       },
       {
         id: "forest-green",
