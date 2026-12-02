@@ -194,8 +194,8 @@ const ALL_LINES = [
       bottom: "/images/products/030426e21.webp",
       },
       {
-        id: "kelly-green",
-        label: "Kelly Green",
+        id: "emerald",
+        label: "Emerald",
         swatch: "#1e803e",
         front: "/images/products/ef3760cfc.webp",
         back: "/images/products/76a34201e.webp",

@@ -36,6 +36,12 @@
   to = "/.netlify/functions/stripe-webhook"
   status = 200
 
+# Kelly Green was renamed Emerald (2026-12): keep the old product URL alive.
+[[redirects]]
+  from = "/collection/trellara-flap/kelly-green"
+  to = "/collection/trellara-flap/emerald"
+  status = 301
+
 # Known client-side routes: served with a normal 200 so they're indexable.
 # List these BEFORE the catch-all so they match first.
 [[redirects]]
