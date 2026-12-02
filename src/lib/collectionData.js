@@ -160,6 +160,7 @@ const ALL_LINES = [
       {
         id: "vienna-navy",
         label: "Vienna Navy",
+        hidden: true,
         swatch: "#34414c",
         front: "/images/products/eed01b200.webp",
       back: "/images/products/ade015231.webp",
