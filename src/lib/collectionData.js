@@ -176,6 +176,7 @@ const ALL_LINES = [
       {
         id: "vienna-brown",
         label: "Vienna Brown",
+        hidden: true,
         swatch: "#594f49",
         front: "/images/products/07e0b15dd.webp",
       back: "/images/products/799dcfa2c.webp",
