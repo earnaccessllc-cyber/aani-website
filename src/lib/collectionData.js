@@ -2,7 +2,11 @@
 // To mark a color sold out, add `soldOut: true` to that colorway. The product
 // page then shows "Sold Out", checkout refuses it, and Google is told it is
 // out of stock. Remove the line (or set it to false) when it is back.
-export const COLLECTION_LINES = [
+//
+// To hide a color everywhere (collection, product page, home, sitemap, Google
+// feed, checkout) without deleting it, add `hidden: true` to that colorway.
+// Remove the line to bring it back.
+const ALL_LINES = [
   {
     id: "intrecciato",
     category: "woven",
@@ -25,6 +29,7 @@ export const COLLECTION_LINES = [
       {
         id: "espresso",
         label: "Espresso",
+        hidden: true,
         swatch: "#3b2314",
         front: "/images/products/7c0c46de0-m.webp",
         back:  "/images/products/23c56172f-m.webp",
@@ -88,6 +93,7 @@ export const COLLECTION_LINES = [
       {
         id: "espresso",
         label: "Espresso",
+        hidden: true,
         swatch: "#3b2314",
         front: "/images/products/74ed2f359.webp",
         back:  "/images/products/23c56172f-m.webp",
@@ -109,6 +115,7 @@ export const COLLECTION_LINES = [
       {
         id: "stone",
         label: "Stone",
+        hidden: true,
         swatch: "#a09b93",
         front: "/images/products/1e6d26e8c.webp",
         back:  "/images/products/528e27e9e.webp",
@@ -154,6 +161,7 @@ export const COLLECTION_LINES = [
       {
         id: "vienna-navy",
         label: "Vienna Navy",
+        hidden: true,
         swatch: "#34414c",
         front: "/images/products/eed01b200.webp",
       back: "/images/products/ade015231.webp",
@@ -170,6 +178,7 @@ export const COLLECTION_LINES = [
       {
         id: "vienna-brown",
         label: "Vienna Brown",
+        hidden: true,
         swatch: "#594f49",
         front: "/images/products/07e0b15dd.webp",
       back: "/images/products/799dcfa2c.webp",
@@ -194,3 +203,9 @@ export const COLLECTION_LINES = [
     ],
   },
 ];
+
+// Everything else in the site reads this: colorways marked `hidden` are dropped.
+export const COLLECTION_LINES = ALL_LINES.map((line) => ({
+  ...line,
+  colorways: line.colorways.filter((cw) => !cw.hidden),
+}));
