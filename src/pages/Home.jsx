@@ -2,7 +2,6 @@ import React from "react";
 import SEO, { SITE_URL } from "../components/SEO";
 import Navbar from "../components/landing/Navbar";
 import HeroSection from "../components/landing/HeroSection";
-import ProductGrid from "../components/landing/ProductGrid";
 import ImageBreak from "../components/landing/ImageBreak";
 import Footer from "../components/landing/Footer";
 
@@ -42,7 +41,6 @@ export default function Home() {
       <Navbar />
       <h1 className="sr-only">AANI Italian Leather Clutches and Handbags</h1>
       <HeroSection />
-      <ProductGrid />
       <ImageBreak />
       <Footer />
     </div>
