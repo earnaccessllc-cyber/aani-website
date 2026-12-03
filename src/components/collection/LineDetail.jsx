@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft, ShoppingBag, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCart } from "@/lib/cart";
+import PreorderTag from "@/components/PreorderTag";
+import { PREORDER } from "@/lib/collectionData";
 
 export default function LineDetail({ line, initialColorwayId, onBack, onColorwayChange }) {
   const [selectedColorway, setSelectedColorway] = useState(
@@ -200,6 +202,7 @@ export default function LineDetail({ line, initialColorwayId, onBack, onColorway
             <p className="font-sans text-xs tracking-widest uppercase text-primary mb-3">
               Autumn/Winter 2026
             </p>
+            {PREORDER && !selectedColorway.soldOut && <PreorderTag className="self-start mb-3" />}
             <h1 className="font-serif text-4xl md:text-5xl font-light leading-none mb-2">
               {line.name}
             </h1>
@@ -259,7 +262,7 @@ export default function LineDetail({ line, initialColorwayId, onBack, onColorway
               className="flex items-center justify-center gap-2 bg-foreground text-background font-sans text-xs tracking-widest uppercase py-4 px-10 hover:opacity-80 transition-opacity self-start"
             >
               <ShoppingBag className="w-3.5 h-3.5" />
-              Add to Bag
+              {PREORDER ? "Preorder" : "Add to Bag"}
             </button>
 
             {/* BNPL Options */}

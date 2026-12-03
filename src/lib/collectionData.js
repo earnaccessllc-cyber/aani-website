@@ -6,6 +6,10 @@
 // To hide a color everywhere (collection, product page, home, sitemap, Google
 // feed, checkout) without deleting it, add `hidden: true` to that colorway.
 // Remove the line to bring it back.
+// Every bag is currently sold as a preorder. Set to false once stock arrives;
+// that removes the tag across the site and restores the "Add to Bag" button.
+export const PREORDER = true;
+
 const ALL_LINES = [
   {
     id: "intrecciato",

@@ -6,6 +6,8 @@ import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
 import { useCollectionLines } from "@/lib/useCollectionLines";
 import SEO from "@/components/SEO";
+import PreorderTag from "@/components/PreorderTag";
+import { PREORDER } from "@/lib/collectionData";
 
 function ColorwayCard({ line, colorway, index }) {
   return (
@@ -24,6 +26,7 @@ function ColorwayCard({ line, colorway, index }) {
           loading="eager"
           decoding="async"
         />
+        {PREORDER && !colorway.soldOut && <PreorderTag className="absolute top-2 left-2" />}
       </div>
       <div className="flex items-end justify-between gap-4">
         <div>

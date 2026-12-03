@@ -4,6 +4,7 @@ import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
 import LineDetail from "@/components/collection/LineDetail";
 import { useCollectionLines } from "@/lib/useCollectionLines";
+import { PREORDER } from "@/lib/collectionData";
 import PageNotFound from "@/lib/PageNotFound";
 import SEO, { SITE_URL, canonicalUrl } from "@/components/SEO";
 
@@ -47,7 +48,9 @@ export default function Product() {
         price: line.price,
         availability: colorway.soldOut
           ? "https://schema.org/OutOfStock"
-          : "https://schema.org/InStock",
+          : PREORDER
+            ? "https://schema.org/PreOrder"
+            : "https://schema.org/InStock",
         itemCondition: "https://schema.org/NewCondition",
         hasMerchantReturnPolicy: {
           "@type": "MerchantReturnPolicy",

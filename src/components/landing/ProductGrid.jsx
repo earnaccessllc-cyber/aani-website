@@ -1,6 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useCollectionLines } from "@/lib/useCollectionLines";
+import PreorderTag from "@/components/PreorderTag";
+import { PREORDER } from "@/lib/collectionData";
 
 // Image-led grid, no copy beyond name, color and price.
 export default function ProductGrid() {
@@ -18,7 +20,7 @@ export default function ProductGrid() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-background">
         {tiles.map(({ line, colorway }) => (
           <Link key={`${line.id}-${colorway.id}`} to={`/collection/${line.id}/${colorway.id}`} className="group block bg-[#ebebeb]">
-            <div className="aspect-[4/5] overflow-hidden">
+            <div className="relative aspect-[4/5] overflow-hidden">
               <img
                 src={colorway.front}
                 alt={`${line.name} in ${colorway.label}`}
@@ -26,6 +28,7 @@ export default function ProductGrid() {
                 loading="lazy"
                 decoding="async"
               />
+              {PREORDER && !colorway.soldOut && <PreorderTag className="absolute top-3 left-3" />}
             </div>
             <div className="px-4 pb-5 -mt-2 flex items-baseline justify-between gap-3 font-sans text-xs tracking-wide uppercase">
               <span className="text-foreground">{line.name.replace(/^The /, "")}<span className="text-muted-foreground"> — {colorway.label}</span></span>
