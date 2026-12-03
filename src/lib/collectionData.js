@@ -65,6 +65,7 @@ const ALL_LINES = [
       {
         id: "winter-green",
         label: "Winter Green",
+        hidden: true,
         swatch: "#1f4d2e",
         front: "/images/products/8f3a1c6d0-g.webp",
         back:  "/images/products/4b8d0f6e3-g.webp",
@@ -108,6 +109,7 @@ const ALL_LINES = [
       {
         id: "forest-green",
         label: "Forest Green",
+        hidden: true,
         swatch: "#244830",
         front: "/images/products/6caf9e7d2.webp",
         back:  "/images/products/5a78d83b9.webp",
@@ -204,6 +206,7 @@ const ALL_LINES = [
       {
         id: "forest-green",
         label: "Forest Green",
+        hidden: true,
         swatch: "#244830",
         front: "/images/products/tv-forest-green.webp",
         back: "/images/products/tv-forest-green-back.webp",
