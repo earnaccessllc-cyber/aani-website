@@ -111,8 +111,8 @@ const ALL_LINES = [
         back:  "/images/products/0f34927a6-v3.webp",
       },
       {
-        id: "forest-green",
-        label: "Forest Green",
+        id: "winter-green",
+        label: "Winter Green",
         hidden: true,
         swatch: "#244830",
         front: "/images/products/6caf9e7d2.webp",
@@ -208,8 +208,8 @@ const ALL_LINES = [
         bottom: "/images/products/emerald-bottom.webp",
       },
       {
-        id: "forest-green",
-        label: "Forest Green",
+        id: "winter-green",
+        label: "Winter Green",
         hidden: true,
         swatch: "#244830",
         front: "/images/products/tv-forest-green.webp",

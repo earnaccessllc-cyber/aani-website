@@ -21,10 +21,10 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
-# Liscio's green colorway was renamed from Emerald to Forest Green; keep the old link working.
+# Liscio's green colorway was renamed from Emerald to Winter Green; keep the old link working.
 [[redirects]]
   from = "/collection/liscio/emerald"
-  to = "/collection/liscio/forest-green"
+  to = "/collection/liscio/winter-green"
   status = 301
 
 # API endpoints (Stripe checkout). Declared explicitly and BEFORE the SPA
