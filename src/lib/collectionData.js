@@ -106,9 +106,9 @@ const ALL_LINES = [
         back:  "/images/products/0f34927a6-v3.webp",
       },
       {
-        id: "emerald",
-        label: "Emerald",
-        swatch: "#2d6a4f",
+        id: "forest-green",
+        label: "Forest Green",
+        swatch: "#244830",
         front: "/images/products/6caf9e7d2.webp",
         back:  "/images/products/5a78d83b9.webp",
       },
