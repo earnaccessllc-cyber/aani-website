@@ -3,7 +3,7 @@
 // Merchant Center at https://aanimetier.com/products.xml as a scheduled fetch
 // and new bags, price changes and sold-out colors flow through on each deploy.
 import { writeFileSync } from "node:fs";
-import { COLLECTION_LINES } from "../src/lib/collectionData.js";
+import { COLLECTION_LINES, PREORDER, SHIP_DATE_ISO } from "../src/lib/collectionData.js";
 
 const SITE_URL = "https://aanimetier.com";
 // Google's taxonomy id for Apparel & Accessories > Handbags, Wallets & Cases > Handbags.
@@ -28,7 +28,8 @@ const items = COLLECTION_LINES.flatMap((line) =>
       "g:link": `${SITE_URL}/collection/${line.id}/${cw.id}/`,
       "g:image_link": absoluteUrl(cw.front),
       "g:additional_image_link": cw.back ? absoluteUrl(cw.back) : null,
-      "g:availability": cw.soldOut ? "out_of_stock" : "in_stock",
+      "g:availability": cw.soldOut ? "out_of_stock" : PREORDER ? "preorder" : "in_stock",
+      "g:availability_date": PREORDER && !cw.soldOut ? `${SHIP_DATE_ISO}T00:00-06:00` : null,
       "g:price": `${Number(line.price).toFixed(2)} USD`,
       "g:brand": "AANI",
       "g:condition": "new",

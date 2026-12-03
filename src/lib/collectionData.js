@@ -9,6 +9,10 @@
 // Every bag is currently sold as a preorder. Set to false once stock arrives;
 // that removes the tag across the site and restores the "Add to Bag" button.
 export const PREORDER = true;
+// Shown beside every preorder (product page, bag, Stripe checkout). Update when the ship window changes.
+export const SHIP_DATE = "January 2027";
+// Last day of the ship window, for Google Merchant Center / structured data.
+export const SHIP_DATE_ISO = "2027-01-31";
 
 const ALL_LINES = [
   {

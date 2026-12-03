@@ -4,7 +4,7 @@
 //
 // NOTE: relative import on purpose — the Netlify function bundler does not
 // know the "@/" alias used elsewhere in src/.
-import { COLLECTION_LINES, PREORDER } from "./collectionData.js";
+import { COLLECTION_LINES, PREORDER, SHIP_DATE } from "./collectionData.js";
 
 export const MAX_QTY = 5; // per style + colorway
 export const MAX_LINES = 10; // distinct style + colorway combos per order
@@ -59,8 +59,8 @@ export function buildCheckoutParams({ items, origin, shippingCents = 0 }) {
         currency: "usd",
         unit_amount: Math.round(line.price * 100),
         product_data: {
-          name: `${line.name} — ${colorway.label}${PREORDER ? " (Preorder)" : ""}`,
-          description: line.material,
+          name: `${line.name} — ${colorway.label}${PREORDER ? ` (Preorder — ships ${SHIP_DATE})` : ""}`,
+          description: PREORDER ? `Ships ${SHIP_DATE}. ${line.material}` : line.material,
           images: [absoluteUrl(colorway.front, origin)],
           metadata: { line_id: line.id, colorway_id: colorway.id },
         },

@@ -4,7 +4,7 @@ import { Loader2, Minus, Plus } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { useCart } from "@/lib/cart";
 import { MAX_QTY } from "@/lib/checkoutCart";
-import { PREORDER } from "@/lib/collectionData";
+import { PREORDER, SHIP_DATE } from "@/lib/collectionData";
 
 const money = (n) => `$${n.toLocaleString()}`;
 
@@ -46,7 +46,7 @@ export default function CartDrawer() {
                   </Link>
                   <div className="flex-1 flex flex-col">
                     <p className="font-serif text-lg font-light leading-tight">{line.name}</p>
-                    <p className="font-sans text-xs tracking-widest uppercase text-muted-foreground mt-1">{colorway.label}{PREORDER ? " · Preorder" : ""}</p>
+                    <p className="font-sans text-xs tracking-widest uppercase text-muted-foreground mt-1">{colorway.label}{PREORDER ? ` · Preorder · Ships ${SHIP_DATE}` : ""}</p>
                     <p className="font-sans text-sm mt-2">{money(line.price)}</p>
 
                     <div className="mt-auto flex items-center justify-between pt-3">
