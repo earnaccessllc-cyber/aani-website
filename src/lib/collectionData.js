@@ -70,7 +70,7 @@ const ALL_LINES = [
         id: "winter-green",
         label: "Winter Green",
         hidden: true,
-        swatch: "#1f4d2e",
+        swatch: "#244830",
         front: "/images/products/8f3a1c6d0-g.webp",
         back:  "/images/products/4b8d0f6e3-g.webp",
       },
