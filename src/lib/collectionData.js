@@ -66,6 +66,7 @@ const ALL_LINES = [
       {
         id: "cobalt",
         label: "Cobalt Blue",
+        hidden: true,
         swatch: "#174789",
         front: "/images/products/e47c92d15-g.webp",
         back:  "/images/products/a93b6e2d5.webp",
@@ -155,6 +156,7 @@ const ALL_LINES = [
       {
         id: "cobalt-blue",
         label: "Cobalt Blue",
+        hidden: true,
         swatch: "#3e6696",
         front: "/images/products/c54196418.webp",
       back: "/images/products/f421f14a8.webp",
