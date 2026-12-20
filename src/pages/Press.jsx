@@ -22,7 +22,7 @@ function priceRange() {
 const FACTS = [
   { label: "House", value: "AANI, an independent luxury leather goods house" },
   { label: "Creative Director", value: "Andrena" },
-  { label: "Material", value: "Italian calfskin, naturally dyed" },
+  { label: "Material", value: "Calfskin, naturally dyed" },
   { label: "Making", value: "Made by hand in our atelier, from first cut to final stitch" },
   { label: "Styles", value: "Trellara Portfolio Clutch and Trivette Clutch (hand-woven), and Liscio Clutch (smooth full-grain)" },
   { label: "Colorways", value: "Noir, Cognac, Emerald, Stone; Trivette Clutch also in Vienna Fog, Vienna Tan, Vienna Black, Emerald, Winter Green" },
@@ -32,7 +32,7 @@ const FACTS = [
 
 const IMAGES = [
   { src: "/atelier-clutch-wall.jpg", alt: "AANI clutches in the atelier" },
-  { src: "/craft-leather-strips-v2.jpg", alt: "Italian calfskin strips prepared for the Trellara weave" },
+  { src: "/craft-leather-strips-v2.jpg", alt: "Calfskin strips prepared for the Trellara weave" },
   { src: "/woven-clutch-denim-v3.jpg", alt: "The AANI Trellara woven clutch" },
   { src: "/images/products/b3f81a0e7-g.webp", alt: "Trellara Portfolio Clutch in Noir" },
   { src: "/images/products/c91e4f7a2-g.webp", alt: "Trellara Portfolio Clutch in Stone" },
@@ -64,7 +64,7 @@ export default function Press() {
             About <span className="italic">AANI</span>
           </motion.h2>
           <motion.p variants={fadeUp} custom={1} className="font-sans text-sm leading-relaxed text-muted-foreground mb-6">
-            AANI is an independent luxury leather goods house making clutches by hand from Italian calfskin. Each piece begins with a simple silhouette, then turns up the volume through exaggerated shape and bold proportion — minimal in form, bold in feeling.
+            AANI is an independent luxury leather goods house making clutches by hand from calfskin. Each piece begins with a simple silhouette, then turns up the volume through exaggerated shape and bold proportion — minimal in form, bold in feeling.
           </motion.p>
           <motion.p variants={fadeUp} custom={2} className="font-sans text-sm leading-relaxed text-muted-foreground">
             The signature Trellara weave is cut and interlaced by hand, with a single piece taking 48 to 72 hours to weave. Pieces are released in strictly limited monthly runs.
@@ -76,7 +76,7 @@ export default function Press() {
             Creative <span className="italic">direction</span>
           </motion.h2>
           <motion.p variants={fadeUp} custom={1} className="font-sans text-sm leading-relaxed text-muted-foreground">
-            Andrena leads creative direction at AANI. With a background in fashion, she brings an eye for material, proportion and restraint to every piece. Her work for the house pairs minimal silhouettes with bold, exaggerated form, each made by hand from Italian calfskin.
+            Andrena leads creative direction at AANI. With a background in fashion, she brings an eye for material, proportion and restraint to every piece. Her work for the house pairs minimal silhouettes with bold, exaggerated form, each made by hand from calfskin.
           </motion.p>
         </motion.div>
 

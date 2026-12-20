@@ -13,7 +13,7 @@ const ORGANIZATION_JSON_LD = {
   url: SITE_URL,
   logo: `${SITE_URL}/aani-logo.png`,
   description:
-    "AANI is a luxury leather goods house making clutches and handbags by hand in premium Italian leather — from our signature woven Trellara styles to smooth, minimal silhouettes.",
+    "AANI is a luxury leather goods house making clutches and handbags by hand in premium leather — from our signature woven Trellara styles to smooth, minimal silhouettes.",
   email: "contact@aanimetier.com",
   contactPoint: {
     "@type": "ContactPoint",
@@ -33,13 +33,13 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="AANI | Italian Leather Handbags & Clutches"
-        description="Minimal in form, bold in feeling. Italian leather clutches and handbags, each made by hand in our atelier from first cut to final stitch."
+        title="AANI | Leather Handbags & Clutches"
+        description="Minimal in form, bold in feeling. Leather clutches and handbags, each made by hand in our atelier from first cut to final stitch."
         path="/"
         jsonLd={[ORGANIZATION_JSON_LD, WEBSITE_JSON_LD]}
       />
       <Navbar />
-      <h1 className="sr-only">AANI Italian Leather Clutches and Handbags</h1>
+      <h1 className="sr-only">AANI Leather Clutches and Handbags</h1>
       <HeroSection />
       <ImageBreak />
       <Footer />

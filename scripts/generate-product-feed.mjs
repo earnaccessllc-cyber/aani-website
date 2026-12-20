@@ -24,7 +24,7 @@ const items = COLLECTION_LINES.flatMap((line) =>
       "g:id": `${line.id}-${cw.id}`,
       "g:item_group_id": line.id,
       "g:title": `AANI ${line.name.replace(/^The /, "")} in ${cw.label} | Handmade ${line.subtitle} Clutch`,
-      "g:description": `${line.description} ${line.material}. Handmade AANI luxury Italian leather clutch in the ${cw.label} colorway.`,
+      "g:description": `${line.description} ${line.material}. Handmade AANI luxury leather clutch in the ${cw.label} colorway.`,
       "g:link": `${SITE_URL}/collection/${line.id}/${cw.id}/`,
       "g:image_link": absoluteUrl(cw.front),
       "g:additional_image_link": cw.back ? absoluteUrl(cw.back) : null,
@@ -56,7 +56,7 @@ writeFileSync(
   <channel>
     <title>AANI</title>
     <link>${SITE_URL}</link>
-    <description>AANI Italian leather handbags and clutches</description>
+    <description>AANI leather handbags and clutches</description>
 ${items.join("\n")}
   </channel>
 </rss>

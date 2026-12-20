@@ -138,7 +138,7 @@ const ALL_LINES = [
     category: "woven",
     name: "Trivette Clutch",
     subtitle: "Woven Leather",
-    material: "Hand-woven Italian leather, trellara technique",
+    material: "Hand-woven leather, trellara technique",
     description:
       "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark. Measures 17.5 in wide, 6 in high and 5 in deep.",
     price: 472,

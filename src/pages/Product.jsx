@@ -37,7 +37,7 @@ export default function Product() {
       image: [colorway.front, colorway.back].filter(Boolean).map(absoluteUrl),
       sku: `${line.id}-${colorway.id}`,
       color: colorway.label,
-      material: "Italian leather",
+      material: "Leather",
       category: line.subtitle,
       brand: { "@type": "Brand", name: "AANI Métier" },
       url: canonicalUrl(path),
