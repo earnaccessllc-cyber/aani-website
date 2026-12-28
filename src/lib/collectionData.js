@@ -54,7 +54,7 @@ const ALL_LINES = [
         label: "Emerald",
         swatch: "#3f7a45",
         front: "/images/products/2d7b5e904-g.webp",
-        back:  "/images/products/7e2c9b4a1-v2.webp",
+        back:  "/images/products/7e2c9b4a1-v3.webp",
       },
       {
         id: "stone",
