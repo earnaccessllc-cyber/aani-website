@@ -46,8 +46,8 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/5a0d6c3b8-g.webp",
-        back:  "/images/products/0f34927a6-v3.webp",
+        front: "/images/products/5a0d6c3b8-g-s1.webp",
+        back:  "/images/products/0f34927a6-v3-s1.webp",
       },
       {
         id: "emerald",
@@ -112,8 +112,8 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/c5d94ab37.webp",
-        back:  "/images/products/d3a60e8c4.webp",
+        front: "/images/products/c5d94ab37-s1.webp",
+        back:  "/images/products/d3a60e8c4-s1.webp",
       },
       {
         id: "winter-green",
@@ -143,14 +143,14 @@ const ALL_LINES = [
       "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark. Measures 17.5 in wide, 6 in high and 5 in deep.",
     price: 472,
     heroImage:
-      "/images/products/e05146857.webp",
+      "/images/products/e05146857-s1.webp",
     colorways: [
       {
         id: "fog",
         label: "Vienna Fog",
         swatch: "#819298",
-        front: "/images/products/e05146857.webp",
-      back: "/images/products/adb4c986f.webp",
+        front: "/images/products/e05146857-s1.webp",
+      back: "/images/products/adb4c986f-s1.webp",
       bottom: "/images/products/7a0ed2d82.webp",
       },
       {
@@ -166,8 +166,8 @@ const ALL_LINES = [
         id: "vienna-tan",
         label: "Vienna Tan",
         swatch: "#844f34",
-        front: "/images/products/44d543912.webp",
-      back: "/images/products/e0969ea7d.webp",
+        front: "/images/products/44d543912-s1.webp",
+      back: "/images/products/e0969ea7d-s1.webp",
       bottom: "/images/products/b244acf87.webp",
       },
       {
@@ -201,16 +201,16 @@ const ALL_LINES = [
         id: "vienna-black",
         label: "Vienna Black",
         swatch: "#1c1c1e",
-        front: "/images/products/9ce31363d.webp",
-      back: "/images/products/0b8b00c9f.webp",
+        front: "/images/products/9ce31363d-s1.webp",
+      back: "/images/products/0b8b00c9f-s1.webp",
       bottom: "/images/products/030426e21.webp",
       },
       {
         id: "emerald",
         label: "Emerald",
         swatch: "#218f68",
-        front: "/images/products/emerald-front.webp",
-        back: "/images/products/emerald-back.webp",
+        front: "/images/products/emerald-front-s1.webp",
+        back: "/images/products/emerald-back-s1.webp",
         bottom: "/images/products/emerald-bottom.webp",
       },
       {
