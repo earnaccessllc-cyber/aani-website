@@ -167,8 +167,8 @@ const ALL_LINES = [
         label: "Vienna Tan",
         swatch: "#844f34",
         front: "/images/products/44d543912-s1.webp",
-      back: "/images/products/e0969ea7d-s1.webp",
-      bottom: "/images/products/b244acf87.webp",
+      back: "/images/products/tan-back-v2.webp",
+      bottom: "/images/products/tan-bottom-v2.webp",
       },
       {
         id: "vienna-navy",
