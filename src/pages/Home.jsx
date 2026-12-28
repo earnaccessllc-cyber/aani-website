@@ -41,6 +41,17 @@ export default function Home() {
       <Navbar />
       <h1 className="sr-only">AANI Leather Clutches and Handbags</h1>
       <HeroSection />
+      <section className="mt-16 md:mt-24 px-6">
+        <img
+          src="/images/fog-gloves-lifestyle.webp"
+          alt="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
+          width={1856}
+          height={2304}
+          className="mx-auto w-full max-w-3xl h-auto"
+          loading="lazy"
+          decoding="async"
+        />
+      </section>
       <ImageBreak />
       <Footer />
     </div>
