@@ -32,7 +32,7 @@ const ALL_LINES = [
         label: "Noir",
         swatch: "#1a1a1a",
         front: "/images/products/b3f81a0e7-g.webp",
-        back:  "/images/products/ba589baef-v3.webp",
+        back:  "/images/products/ba589baef-v4.webp",
       },
       {
         id: "espresso",
@@ -98,7 +98,7 @@ const ALL_LINES = [
         label: "Noir",
         swatch: "#1a1a1a",
         front: "/images/products/216044cf5.webp",
-        back:  "/images/products/ba589baef-v3.webp",
+        back:  "/images/products/ba589baef-v4.webp",
       },
       {
         id: "espresso",
