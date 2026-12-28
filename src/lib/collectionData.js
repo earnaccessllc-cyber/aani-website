@@ -23,7 +23,7 @@ const ALL_LINES = [
     material: "Hand-woven calfskin, trellara technique",
     description:
       "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
-    price: 298,
+    price: 246,
     heroImage:
       "/images/products/2d7b5e904-v2.webp",
     colorways: [
@@ -89,7 +89,7 @@ const ALL_LINES = [
     material: "Full-grain pebbled calfskin",
     description:
       "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and three button pockets let the material speak for itself.",
-    price: 248,
+    price: 198,
     heroImage:
       "/images/products/e4c81a7f9.webp",
     colorways: [
