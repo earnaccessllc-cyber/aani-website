@@ -83,24 +83,22 @@ const ALL_LINES = [
   },
   {
     id: "liscio",
-    // Hidden while the style is being redone. Remove this line to bring it back.
-    hidden: true,
     category: "smooth",
     name: "Liscio Clutch",
-    subtitle: "Smooth Leather",
-    material: "Full-grain smooth calfskin",
+    subtitle: "Pebbled Leather",
+    material: "Full-grain pebbled calfskin",
     description:
-      "The Liscio presents the purest expression of the leather itself — full-grain calfskin selected for its natural grain and hand-finished to a subtle burnished luster. Its clean lines and oversized leather-covered dome button allow the material to speak without interruption.",
+      "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and oversized leather-covered dome button allow the material to speak without interruption.",
     price: 248,
     heroImage:
-      "/images/products/216044cf5.webp",
+      "/images/products/a1f7c3d20.webp",
     colorways: [
       {
         id: "noir",
         label: "Noir",
         swatch: "#1a1a1a",
-        front: "/images/products/216044cf5.webp",
-        back:  "/images/products/ba589baef-v4.webp",
+        front: "/images/products/a1f7c3d20.webp",
+        back:  "/images/products/b82e6f915.webp",
       },
       {
         id: "espresso",
@@ -114,8 +112,8 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/835bf3540.webp",
-        back:  "/images/products/0f34927a6-v3.webp",
+        front: "/images/products/c5d94ab37.webp",
+        back:  "/images/products/d3a60e8c4.webp",
       },
       {
         id: "winter-green",
