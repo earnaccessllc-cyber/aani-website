@@ -61,7 +61,7 @@ const ALL_LINES = [
         label: "Stone",
         swatch: "#8a9fa3",
         front: "/images/products/c91e4f7a2-g.webp",
-        back:  "/images/products/d9e08b3f6.webp",
+        back:  "/images/products/d9e08b3f6-v2.webp",
       },
       {
         id: "cobalt",
