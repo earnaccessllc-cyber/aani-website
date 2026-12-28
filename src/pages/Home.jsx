@@ -48,14 +48,18 @@ export default function Home() {
           aria-label="Shop the Trellara Portfolio Clutch in Fog"
           className="mx-auto block max-w-5xl"
         >
-          <img
-            src="/images/fog-gloves-lifestyle-wide.webp"
-            alt="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
-            width={2400}
-            height={1792}
+          <video
+            src="/videos/fog-gloves-tilt.mp4"
+            poster="/images/fog-gloves-lifestyle-wide.webp"
+            aria-label="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
+            width={1600}
+            height={1194}
             className="w-full h-auto"
-            loading="lazy"
-            decoding="async"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
           />
         </Link>
       </section>
