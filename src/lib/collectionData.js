@@ -31,7 +31,7 @@ const ALL_LINES = [
         id: "noir",
         label: "Noir",
         swatch: "#1a1a1a",
-        front: "/images/products/b3f81a0e7-g.webp",
+        front: "/images/products/b3f81a0e7-v3.webp",
         back:  "/images/products/ba589baef-v4.webp",
       },
       {
