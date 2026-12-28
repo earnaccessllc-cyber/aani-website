@@ -25,7 +25,7 @@ const ALL_LINES = [
       "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
     price: 298,
     heroImage:
-      "/images/products/2d7b5e904-g.webp",
+      "/images/products/2d7b5e904-v2.webp",
     colorways: [
       {
         id: "noir",
@@ -53,8 +53,8 @@ const ALL_LINES = [
         id: "emerald",
         label: "Emerald",
         swatch: "#3f7a45",
-        front: "/images/products/2d7b5e904-g.webp",
-        back:  "/images/products/7e2c9b4a1-v3.webp",
+        front: "/images/products/2d7b5e904-v2.webp",
+        back:  "/images/products/7e2c9b4a1-v4.webp",
       },
       {
         id: "stone",
