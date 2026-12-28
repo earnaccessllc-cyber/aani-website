@@ -91,14 +91,14 @@ const ALL_LINES = [
       "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and oversized leather-covered dome button allow the material to speak without interruption.",
     price: 248,
     heroImage:
-      "/images/products/a1f7c3d20.webp",
+      "/images/products/e4c81a7f9.webp",
     colorways: [
       {
         id: "noir",
         label: "Noir",
         swatch: "#1a1a1a",
-        front: "/images/products/a1f7c3d20.webp",
-        back:  "/images/products/b82e6f915.webp",
+        front: "/images/products/e4c81a7f9.webp",
+        back:  "/images/products/f9d26b0c5.webp",
       },
       {
         id: "espresso",

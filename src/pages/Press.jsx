@@ -36,7 +36,7 @@ const IMAGES = [
   { src: "/woven-clutch-denim-v3.jpg", alt: "The AANI Trellara woven clutch" },
   { src: "/images/products/b3f81a0e7-v3.webp", alt: "Trellara Portfolio Clutch in Noir" },
   { src: "/images/products/c91e4f7a2-v2.webp", alt: "Trellara Portfolio Clutch in Stone" },
-  { src: "/images/products/a1f7c3d20.webp", alt: "Liscio Clutch in Noir" },
+  { src: "/images/products/e4c81a7f9.webp", alt: "Liscio Clutch in Noir" },
 ];
 
 export default function Press() {
