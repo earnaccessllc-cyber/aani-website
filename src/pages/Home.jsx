@@ -43,11 +43,11 @@ export default function Home() {
       <HeroSection />
       <section className="mt-16 md:mt-24 px-6">
         <img
-          src="/images/fog-gloves-lifestyle.webp"
+          src="/images/fog-gloves-lifestyle-wide.webp"
           alt="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
-          width={1856}
-          height={2304}
-          className="mx-auto w-full max-w-3xl h-auto"
+          width={2400}
+          height={1792}
+          className="mx-auto w-full max-w-5xl h-auto"
           loading="lazy"
           decoding="async"
         />
