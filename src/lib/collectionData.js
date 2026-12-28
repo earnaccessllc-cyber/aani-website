@@ -46,8 +46,8 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/5a0d6c3b8-g-s1.webp",
-        back:  "/images/products/0f34927a6-v3-s1.webp",
+        front: "/images/products/trellara-tan-front-v2.webp",
+        back:  "/images/products/trellara-tan-back-v2.webp",
       },
       {
         id: "emerald",
