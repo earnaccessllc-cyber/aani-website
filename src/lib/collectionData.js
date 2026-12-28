@@ -210,8 +210,8 @@ const ALL_LINES = [
         label: "Emerald",
         swatch: "#218f68",
         front: "/images/products/emerald-front-s1.webp",
-        back: "/images/products/emerald-back-s1.webp",
-        bottom: "/images/products/emerald-bottom.webp",
+        back: "/images/products/trivette-emerald-back-v2.webp",
+        bottom: "/images/products/trivette-emerald-bottom-v2.webp",
       },
       {
         id: "winter-green",
