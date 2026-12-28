@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import SEO, { SITE_URL } from "../components/SEO";
 import Navbar from "../components/landing/Navbar";
 import HeroSection from "../components/landing/HeroSection";
@@ -42,15 +43,21 @@ export default function Home() {
       <h1 className="sr-only">AANI Leather Clutches and Handbags</h1>
       <HeroSection />
       <section className="mt-16 md:mt-24 px-6">
-        <img
-          src="/images/fog-gloves-lifestyle-wide.webp"
-          alt="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
-          width={2400}
-          height={1792}
-          className="mx-auto w-full max-w-5xl h-auto"
-          loading="lazy"
-          decoding="async"
-        />
+        <Link
+          to="/collection/intrecciato/stone"
+          aria-label="Shop the Trellara Portfolio Clutch in Fog"
+          className="mx-auto block max-w-5xl"
+        >
+          <img
+            src="/images/fog-gloves-lifestyle-wide.webp"
+            alt="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
+            width={2400}
+            height={1792}
+            className="w-full h-auto"
+            loading="lazy"
+            decoding="async"
+          />
+        </Link>
       </section>
       <ImageBreak />
       <Footer />
