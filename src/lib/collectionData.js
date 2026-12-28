@@ -83,6 +83,8 @@ const ALL_LINES = [
   },
   {
     id: "liscio",
+    // Hidden while the style is being redone. Remove this line to bring it back.
+    hidden: true,
     category: "smooth",
     name: "Liscio Clutch",
     subtitle: "Smooth Leather",
@@ -226,8 +228,8 @@ const ALL_LINES = [
   },
 ];
 
-// Everything else in the site reads this: colorways marked `hidden` are dropped.
-export const COLLECTION_LINES = ALL_LINES.map((line) => ({
+// Everything else in the site reads this: lines and colorways marked `hidden` are dropped.
+export const COLLECTION_LINES = ALL_LINES.filter((line) => !line.hidden).map((line) => ({
   ...line,
   colorways: line.colorways.filter((cw) => !cw.hidden),
 }));

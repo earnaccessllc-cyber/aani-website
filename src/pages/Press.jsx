@@ -24,7 +24,7 @@ const FACTS = [
   { label: "Creative Director", value: "Andrena" },
   { label: "Material", value: "Calfskin, naturally dyed" },
   { label: "Making", value: "Made by hand in our atelier, from first cut to final stitch" },
-  { label: "Styles", value: "Trellara Portfolio Clutch and Trivette Clutch (hand-woven), and Liscio Clutch (smooth full-grain)" },
+  { label: "Styles", value: "Trellara Portfolio Clutch and Trivette Clutch (hand-woven)" },
   { label: "Colorways", value: "Noir, Cognac, Emerald, Stone; Trivette Clutch also in Vienna Fog, Vienna Tan, Vienna Black, Emerald, Winter Green" },
   { label: "Price", value: priceRange() },
   { label: "Availability", value: "Limited monthly runs, sold directly at aanimetier.com" },
@@ -36,7 +36,6 @@ const IMAGES = [
   { src: "/woven-clutch-denim-v3.jpg", alt: "The AANI Trellara woven clutch" },
   { src: "/images/products/b3f81a0e7-v3.webp", alt: "Trellara Portfolio Clutch in Noir" },
   { src: "/images/products/c91e4f7a2-v2.webp", alt: "Trellara Portfolio Clutch in Stone" },
-  { src: "/images/products/216044cf5.webp", alt: "Liscio Clutch in Noir" },
 ];
 
 export default function Press() {
