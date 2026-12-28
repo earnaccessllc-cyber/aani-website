@@ -58,7 +58,7 @@ const ALL_LINES = [
       },
       {
         id: "stone",
-        label: "Stone",
+        label: "Fog",
         swatch: "#8a9fa3",
         front: "/images/products/c91e4f7a2-v2.webp",
         back:  "/images/products/d9e08b3f6-v3.webp",
@@ -125,7 +125,7 @@ const ALL_LINES = [
       },
       {
         id: "stone",
-        label: "Stone",
+        label: "Fog",
         hidden: true,
         swatch: "#a09b93",
         front: "/images/products/1e6d26e8c.webp",
