@@ -143,15 +143,15 @@ const ALL_LINES = [
       "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark. Measures 17.5 in wide, 6 in high and 5 in deep.",
     price: 472,
     heroImage:
-      "/images/products/e05146857-s1.webp",
+      "/images/products/fog-front-v2.webp",
     colorways: [
       {
         id: "fog",
         label: "Vienna Fog",
         swatch: "#819298",
-        front: "/images/products/e05146857-s1.webp",
-      back: "/images/products/adb4c986f-s1.webp",
-      bottom: "/images/products/7a0ed2d82.webp",
+        front: "/images/products/fog-front-v2.webp",
+      back: "/images/products/fog-back-v2.webp",
+      bottom: "/images/products/fog-bottom-v2.webp",
       },
       {
         id: "cobalt-blue",
