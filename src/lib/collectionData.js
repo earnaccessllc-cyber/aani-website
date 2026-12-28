@@ -88,7 +88,7 @@ const ALL_LINES = [
     subtitle: "Pebbled Leather",
     material: "Full-grain pebbled calfskin",
     description:
-      "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and oversized leather-covered dome button allow the material to speak without interruption.",
+      "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and three button pockets let the material speak for itself.",
     price: 248,
     heroImage:
       "/images/products/e4c81a7f9.webp",
