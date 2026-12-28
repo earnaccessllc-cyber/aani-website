@@ -34,7 +34,7 @@ const IMAGES = [
   { src: "/atelier-clutch-wall.jpg", alt: "AANI clutches in the atelier" },
   { src: "/craft-leather-strips-v2.jpg", alt: "Calfskin strips prepared for the Trellara weave" },
   { src: "/woven-clutch-denim-v3.jpg", alt: "The AANI Trellara woven clutch" },
-  { src: "/images/products/b3f81a0e7-g.webp", alt: "Trellara Portfolio Clutch in Noir" },
+  { src: "/images/products/b3f81a0e7-v2.webp", alt: "Trellara Portfolio Clutch in Noir" },
   { src: "/images/products/c91e4f7a2-v2.webp", alt: "Trellara Portfolio Clutch in Stone" },
   { src: "/images/products/216044cf5.webp", alt: "Liscio Clutch in Noir" },
 ];
