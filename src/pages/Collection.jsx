@@ -96,7 +96,8 @@ export default function Collection() {
                 </div>
                 <p className="font-sans text-xs text-muted-foreground">{line.colorways.length} colors</p>
               </div>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 md:gap-8">
+              {/* Four colours sit two-by-two on mid-size screens so none is left alone on a row. */}
+              <div className={`grid grid-cols-2 gap-6 md:gap-8 ${line.colorways.length === 4 ? "lg:grid-cols-4" : "md:grid-cols-3 lg:grid-cols-5"}`}>
                 {line.colorways.map((colorway, i) => (
                   <ColorwayCard
                     key={colorway.id}
