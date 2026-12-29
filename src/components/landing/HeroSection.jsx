@@ -18,14 +18,16 @@ export default function HeroSection() {
           scrim on the left so the white text stays legible. Mobile: a band
           across the top with the copy beneath it, as before. */}
       <div className="relative w-full flex-1 min-h-0 overflow-hidden md:absolute md:inset-0 md:flex-none">
-        <img
-          src={HERO_IMAGE}
-          alt="AANI woven leather clutch"
-          // React 18 only passes the lowercase attribute through to the DOM.
-          // eslint-disable-next-line react/no-unknown-property
-          fetchpriority="high"
-          decoding="async"
-          className="absolute inset-0 w-full h-full object-cover object-[62%_center] md:object-[60%_center]"
+        <video
+          src="/videos/hero-walk-1.mp4"
+          poster={HERO_IMAGE}
+          aria-label="Model walking with the AANI woven leather clutch"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          className="absolute inset-0 w-full h-full object-cover object-center md:object-[60%_center]"
         />
         <div className="md:hidden absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-background/55 to-transparent" />
         <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-transparent" />
