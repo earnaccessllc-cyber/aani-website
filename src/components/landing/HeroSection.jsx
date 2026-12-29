@@ -19,7 +19,7 @@ export default function HeroSection() {
           across the top with the copy beneath it, as before. */}
       <div className="relative w-full flex-1 min-h-0 overflow-hidden md:absolute md:inset-0 md:flex-none">
         <video
-          src="/videos/hero-walk-1.mp4"
+          src="/videos/hero-walk-2.mp4"
           poster={HERO_IMAGE}
           aria-label="Model walking with the AANI woven leather clutch"
           autoPlay
