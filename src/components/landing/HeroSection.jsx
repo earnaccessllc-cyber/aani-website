@@ -10,9 +10,9 @@ const HERO_IMAGE = "/hero-3.jpg"; // 2576x1419, ~230 KB
 // The logo on the wall must stay uncropped, so pick the cut that fits the screen shape.
 function heroVideo() {
   const fits = (query) => window.matchMedia(query).matches;
-  if (fits("(min-width: 768px) and (min-aspect-ratio: 5/3)")) return "/videos/hero-walk-logo-wide.mp4";
-  if (fits("(max-width: 767px), (min-aspect-ratio: 5/4)")) return "/videos/hero-walk-logo-mid.mp4";
-  return "/videos/hero-walk-logo-tall.mp4";
+  if (fits("(min-width: 768px) and (min-aspect-ratio: 5/3)")) return "/videos/hero-walk-logo-wide-v2.mp4";
+  if (fits("(max-width: 767px), (min-aspect-ratio: 5/4)")) return "/videos/hero-walk-logo-mid-v2.mp4";
+  return "/videos/hero-walk-logo-tall-v2.mp4";
 }
 
 export default function HeroSection() {
