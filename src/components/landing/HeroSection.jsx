@@ -7,6 +7,14 @@ import { motion } from "framer-motion";
 // (and in index.html's preload) rather than reusing a name.
 const HERO_IMAGE = "/hero-3.jpg"; // 2576x1419, ~230 KB
 
+// The logo on the wall must stay uncropped, so pick the cut that fits the screen shape.
+function heroVideo() {
+  const fits = (query) => window.matchMedia(query).matches;
+  if (fits("(min-width: 768px) and (min-aspect-ratio: 5/3)")) return "/videos/hero-walk-logo-wide.mp4";
+  if (fits("(max-width: 767px), (min-aspect-ratio: 5/4)")) return "/videos/hero-walk-logo-mid.mp4";
+  return "/videos/hero-walk-logo-tall.mp4";
+}
+
 export default function HeroSection() {
   return (
     <section
@@ -17,7 +25,7 @@ export default function HeroSection() {
           across the top with the copy beneath it, as before. */}
       <div className="relative w-full aspect-[4/3] overflow-hidden md:absolute md:inset-0 md:aspect-auto">
         <video
-          src="/videos/hero-walk-2.mp4"
+          src={heroVideo()}
           poster={HERO_IMAGE}
           aria-label="Model walking with the AANI woven leather clutch"
           autoPlay
@@ -25,7 +33,7 @@ export default function HeroSection() {
           loop
           playsInline
           preload="auto"
-          className="absolute inset-0 w-full h-full object-cover object-center md:object-[60%_center]"
+          className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-transparent" />
         <div className="hidden md:block absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/35 to-transparent" />
