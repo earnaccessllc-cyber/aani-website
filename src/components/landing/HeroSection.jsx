@@ -10,13 +10,12 @@ const HERO_IMAGE = "/hero-3.jpg"; // 2576x1419, ~230 KB
 export default function HeroSection() {
   return (
     <section
-      className="relative min-h-screen flex flex-col md:flex-row md:items-center overflow-hidden"
-      style={{ minHeight: "100svh" }}
+      className="relative md:min-h-[100svh] flex flex-col md:flex-row md:items-center overflow-hidden"
     >
       {/* Landscape photo. Desktop: full-bleed behind the copy, with a dark
           scrim on the left so the white text stays legible. Mobile: a band
           across the top with the copy beneath it, as before. */}
-      <div className="relative w-full flex-1 min-h-0 overflow-hidden md:absolute md:inset-0 md:flex-none">
+      <div className="relative w-full aspect-[4/3] overflow-hidden md:absolute md:inset-0 md:aspect-auto">
         <video
           src="/videos/hero-walk-2.mp4"
           poster={HERO_IMAGE}
@@ -28,7 +27,6 @@ export default function HeroSection() {
           preload="auto"
           className="absolute inset-0 w-full h-full object-cover object-center md:object-[60%_center]"
         />
-        <div className="md:hidden absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-background/55 to-transparent" />
         <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-transparent" />
         <div className="hidden md:block absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/35 to-transparent" />
       </div>
