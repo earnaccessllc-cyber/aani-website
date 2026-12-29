@@ -18,7 +18,7 @@ function heroVideo() {
 export default function HeroSection() {
   return (
     <section
-      className="relative md:min-h-[100svh] flex flex-col md:flex-row md:items-center overflow-hidden"
+      className="relative md:min-h-[100svh] flex flex-col md:flex-row md:items-end overflow-hidden"
     >
       {/* Landscape photo. Desktop: full-bleed behind the copy, with a dark
           scrim on the left so the white text stays legible. Mobile: a band
@@ -40,14 +40,14 @@ export default function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full shrink-0 pt-6 pb-10 md:pt-0 md:pb-0">
-        <div className="max-w-xl md:w-1/2 md:pr-10">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full shrink-0 pt-6 pb-10 md:pt-0 md:pb-8 [@media(min-width:768px)_and_(max-height:760px)]:pb-4">
+        <div className="max-w-xl xl:w-1/2 xl:pr-10">
 
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.5 }}
-            className="font-serif text-4xl md:text-6xl lg:text-7xl font-light leading-none tracking-tight text-foreground md:text-white"
+            className="font-serif text-4xl md:text-5xl lg:text-6xl xl:text-7xl [@media(min-width:768px)_and_(max-height:760px)]:text-5xl font-light leading-none tracking-tight text-foreground md:text-white"
           >
             Where minimalism
             <br />
@@ -58,7 +58,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.3 }}
-            className="mt-10"
+            className="mt-10 md:mt-6 [@media(min-width:768px)_and_(max-height:760px)]:mt-3"
           >
             <a
               href="/collection"
