@@ -69,6 +69,9 @@ export default function HeroSection() {
             </a>
           </motion.div>
         </div>
+        <p className="mt-8 md:mt-0 md:absolute md:right-12 md:bottom-8 [@media(min-width:768px)_and_(max-height:760px)]:bottom-4 font-serif text-lg tracking-wide text-muted-foreground md:text-white">
+          AÂNI <span className="italic">· pronounced A-Aw-Nee</span>
+        </p>
       </div>
     </section>
   );
