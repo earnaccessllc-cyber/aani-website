@@ -42,11 +42,11 @@ export default function Home() {
       <Navbar />
       <h1 className="sr-only">AANI Leather Clutches and Handbags</h1>
       <HeroSection />
-      <section className="mt-16 md:mt-24 px-6">
+      <section className="mt-16 md:mt-24">
         <Link
           to="/collection/intrecciato/stone"
           aria-label="Shop the Trellara Portfolio Clutch in Fog"
-          className="mx-auto block max-w-5xl"
+          className="block overflow-hidden"
         >
           <video
             src="/videos/fog-gloves-tilt.mp4"
@@ -54,7 +54,7 @@ export default function Home() {
             aria-label="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
             width={1600}
             height={1194}
-            className="w-full h-auto"
+            className="block w-full h-auto md:aspect-[16/9] md:object-cover md:object-[50%_58%]"
             autoPlay
             muted
             loop
