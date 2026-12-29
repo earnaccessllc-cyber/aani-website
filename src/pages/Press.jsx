@@ -25,7 +25,7 @@ const FACTS = [
   { label: "Material", value: "Calfskin, naturally dyed" },
   { label: "Making", value: "Made by hand in our atelier, from first cut to final stitch" },
   { label: "Styles", value: "Trellara Portfolio Clutch and Trivette Clutch (hand-woven), and Liscio Clutch (pebbled full-grain)" },
-  { label: "Colorways", value: "Noir, Cognac, Emerald, Fog; Trivette Clutch also in Vienna Fog, Vienna Tan, Vienna Black, Emerald, Winter Green" },
+  { label: "Colorways", value: "Noir, Cognac, Emerald, Fog; Trivette Clutch also in Vienna Fog, Vienna Tan, Vienna Black, Emerald" },
   { label: "Price", value: priceRange() },
   { label: "Availability", value: "Limited monthly runs, sold directly at aanimetier.com" },
 ];
@@ -104,7 +104,7 @@ export default function Press() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {IMAGES.map(({ src, alt }, i) => (
               <motion.a key={src} variants={fadeUp} custom={i + 2} href={src} target="_blank" rel="noopener" className="block group">
-                <img src={src} alt={alt} loading="lazy" className="w-full aspect-[4/5] object-cover group-hover:opacity-80 transition-opacity" />
+                <img src={src} alt={alt} loading="lazy" className="w-full aspect-square object-contain bg-[#ececec] group-hover:opacity-80 transition-opacity" />
               </motion.a>
             ))}
           </div>

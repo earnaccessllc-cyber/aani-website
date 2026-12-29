@@ -10,7 +10,7 @@
 // that removes the tag across the site and restores the "Add to Bag" button.
 export const PREORDER = true;
 // Shown beside every preorder (product page, bag, Stripe checkout). Update when the ship window changes.
-export const SHIP_DATE = "January 2027";
+export const SHIP_DATE = "Late January 2027";
 // Last day of the ship window, for Google Merchant Center / structured data.
 export const SHIP_DATE_ISO = "2027-01-31";
 
@@ -22,7 +22,7 @@ const ALL_LINES = [
     subtitle: "Woven Leather",
     material: "Hand-woven calfskin, trellara technique",
     description:
-      "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
+      "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding. Measures 19.5 in wide and 10.5 in high.",
     price: 248,
     heroImage:
       "/images/products/2d7b5e904-v2.webp",
