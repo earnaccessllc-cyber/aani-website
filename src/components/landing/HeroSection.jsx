@@ -1,6 +1,5 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
 
 // Self-hosted from /public. /public filenames aren't content-hashed the way
 // Vite's bundled assets are, and they carry a week-long Cache-Control (see
@@ -32,15 +31,10 @@ export default function HeroSection() {
         <div className="md:hidden absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-background/55 to-transparent" />
         <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-transparent" />
         <div className="hidden md:block absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/35 to-transparent" />
-        <Link
-          to="/collection/trellara-flap/vienna-black"
-          aria-label="Shop the Trivette Clutch in Black"
-          className="absolute inset-0"
-        />
       </div>
 
       {/* Content */}
-      <div className="relative z-10 md:pointer-events-none max-w-7xl mx-auto px-6 md:px-12 w-full shrink-0 pt-6 pb-10 md:pt-0 md:pb-0">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full shrink-0 pt-6 pb-10 md:pt-0 md:pb-0">
         <div className="max-w-xl md:w-1/2 md:pr-10">
 
           <motion.h1
@@ -62,7 +56,7 @@ export default function HeroSection() {
           >
             <a
               href="/collection"
-              className="pointer-events-auto inline-flex items-center gap-3 font-sans text-xs tracking-widest uppercase text-foreground md:text-white border-b border-foreground/30 md:border-white/50 pb-1 hover:border-foreground md:hover:border-white transition-colors duration-300"
+              className="inline-flex items-center gap-3 font-sans text-xs tracking-widest uppercase text-foreground md:text-white border-b border-foreground/30 md:border-white/50 pb-1 hover:border-foreground md:hover:border-white transition-colors duration-300"
             >
               Discover
               <span className="text-lg">→</span>
@@ -70,20 +64,6 @@ export default function HeroSection() {
           </motion.div>
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2"
-      >
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-          className="w-px h-8 bg-foreground/30 md:bg-white/50"
-        />
-      </motion.div>
     </section>
   );
 }
