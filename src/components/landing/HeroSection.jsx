@@ -10,9 +10,9 @@ const HERO_IMAGE = "/hero-3.jpg"; // 2576x1419, ~230 KB
 // The logo on the wall must stay uncropped, so pick the cut that fits the screen shape.
 function heroVideo() {
   const fits = (query) => window.matchMedia(query).matches;
-  if (fits("(min-width: 768px) and (min-aspect-ratio: 5/3)")) return "/videos/hero-walk-logo-wide-v3.mp4";
-  if (fits("(max-width: 767px), (min-aspect-ratio: 5/4)")) return "/videos/hero-walk-logo-mid-v3.mp4";
-  return "/videos/hero-walk-logo-tall-v3.mp4";
+  if (fits("(min-width: 768px) and (min-aspect-ratio: 5/3)")) return "/videos/hero-walk-logo-wide-v4.mp4";
+  if (fits("(max-width: 767px), (min-aspect-ratio: 5/4)")) return "/videos/hero-walk-logo-mid-v4.mp4";
+  return "/videos/hero-walk-logo-tall-v4.mp4";
 }
 
 export default function HeroSection() {
@@ -69,8 +69,8 @@ export default function HeroSection() {
             </a>
           </motion.div>
         </div>
-        <p className="mt-8 md:mt-0 md:absolute md:right-12 md:bottom-8 [@media(min-width:768px)_and_(max-height:760px)]:bottom-4 font-serif text-lg tracking-wide text-muted-foreground md:text-white">
-          AÂNI <span className="italic">· A-Aw-Nee</span>
+        <p className="mt-8 md:hidden font-serif text-lg tracking-[0.5em] text-muted-foreground">
+          A-AW-NEE
         </p>
       </div>
     </section>
