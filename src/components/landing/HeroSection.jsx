@@ -69,9 +69,6 @@ export default function HeroSection() {
             </a>
           </motion.div>
         </div>
-        <p className="mt-8 md:hidden font-serif text-lg tracking-[0.5em] text-muted-foreground">
-          A-AW-NEE
-        </p>
       </div>
     </section>
   );
