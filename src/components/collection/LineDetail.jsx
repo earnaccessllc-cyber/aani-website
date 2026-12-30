@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowLeft, ShoppingBag, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCart } from "@/lib/cart";
 import PreorderTag from "@/components/PreorderTag";
-import { PREORDER, SHIP_DATE } from "@/lib/collectionData";
+import { PREORDER, SHIP_DATE, photoAlt } from "@/lib/collectionData";
 
 export default function LineDetail({ line, initialColorwayId, onBack, onColorwayChange }) {
   const [selectedColorway, setSelectedColorway] = useState(
@@ -83,7 +83,7 @@ export default function LineDetail({ line, initialColorwayId, onBack, onColorway
                     <img
                       key={`${cw.id}-${s}`}
                       src={src}
-                      alt={`${line.name} — ${cw.label} ${s}`}
+                      alt={photoAlt(line, cw, s)}
                       width={1024}
                       height={1024}
                       decoding="async"
@@ -123,7 +123,7 @@ export default function LineDetail({ line, initialColorwayId, onBack, onColorway
                           <img
                             key={`lb-${cw.id}-${s}`}
                             src={src}
-                            alt={`${line.name} — ${cw.label} ${s}`}
+                            alt={photoAlt(line, cw, s)}
                             aria-hidden={!active}
                             onClick={() => setLightbox(false)}
                             className={`col-start-1 row-start-1 max-h-[95dvh] max-w-[95vw] object-contain cursor-zoom-out transition-opacity duration-300 ${

@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { useCollectionLines } from "@/lib/useCollectionLines";
 import PreorderTag from "@/components/PreorderTag";
-import { PREORDER } from "@/lib/collectionData";
+import { PREORDER, photoAlt } from "@/lib/collectionData";
 
 // Image-led grid, no copy beyond name, color and price.
 export default function ProductGrid() {
@@ -23,7 +23,7 @@ export default function ProductGrid() {
             <div className="relative aspect-[4/5] overflow-hidden">
               <img
                 src={colorway.front}
-                alt={`${line.name} in ${colorway.label}`}
+                alt={photoAlt(line, colorway)}
                 className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                 loading="lazy"
                 decoding="async"

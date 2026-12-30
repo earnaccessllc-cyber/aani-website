@@ -27,7 +27,6 @@ const items = COLLECTION_LINES.flatMap((line) =>
       "g:description": `${line.description} ${line.material}. Handmade AANI luxury leather clutch in the ${cw.label} colorway.`,
       "g:link": `${SITE_URL}/collection/${line.id}/${cw.id}/`,
       "g:image_link": absoluteUrl(cw.front),
-      "g:additional_image_link": cw.back ? absoluteUrl(cw.back) : null,
       "g:availability": cw.soldOut ? "out_of_stock" : PREORDER ? "preorder" : "in_stock",
       "g:availability_date": PREORDER && !cw.soldOut ? `${SHIP_DATE_ISO}T00:00-06:00` : null,
       "g:price": `${Number(line.price).toFixed(2)} USD`,
@@ -41,7 +40,9 @@ const items = COLLECTION_LINES.flatMap((line) =>
       "g:gender": "female",
       "g:age_group": "adult",
     };
-    const body = Object.entries(fields)
+    // Back and underside photos, each as its own additional_image_link.
+    const extraImages = [cw.back, cw.bottom].filter(Boolean).map((src) => ["g:additional_image_link", absoluteUrl(src)]);
+    const body = [...Object.entries(fields), ...extraImages]
       .filter(([, v]) => v != null && v !== "")
       .map(([k, v]) => `      <${k}>${escapeXml(v)}</${k}>`)
       .join("\n");

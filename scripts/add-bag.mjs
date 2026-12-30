@@ -9,6 +9,7 @@
  * What it does:
  *   1. Reads the summary text produced by the form.
  *   2. Converts each front/back photo to an optimized WebP in public/images/products/,
+ *      named after the bag, color and view (e.g. aani-liscio-clutch-noir-front-1a2b3c.webp),
  *      placing transparent (background-removed) photos on the shared BACKGROUND color.
  *   3. Appends the new bag to COLLECTION_LINES in src/lib/collectionData.js.
  *
@@ -96,13 +97,17 @@ try {
 fs.mkdirSync(IMG_DIR, { recursive: true });
 
 const warnings = [];
-const converted = new Map(); // source file name -> /images/products/xxxx.webp
-async function convert(fileName) {
+// Photos get descriptive names (aani-<style>-<color>-<view>-<hash>.webp) so Google
+// Images and AI search can tell what each one shows.
+const nameSlug = fields.Name.toLowerCase().replace(/^the\s+/, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const converted = new Map(); // source file name -> /images/products/aani-....webp
+async function convert(fileName, hint) {
   if (converted.has(fileName)) return converted.get(fileName);
   const src = path.join(photosDir, fileName);
   if (!fs.existsSync(src)) fail(`Photo not found: ${fileName}`);
   const hash = crypto.createHash("sha1").update(fs.readFileSync(src)).digest("hex").slice(0, 9);
-  const out = path.join(IMG_DIR, `${hash}.webp`);
+  const base = `aani-${nameSlug}-${hint}-${hash.slice(0, 6)}`;
+  const out = path.join(IMG_DIR, `${base}.webp`);
   if (!fs.existsSync(out)) {
     const meta = await sharp(src).metadata();
     if (!meta.hasAlpha) {
@@ -115,14 +120,15 @@ async function convert(fileName) {
       .webp({ quality: 82 })
       .toFile(out);
   }
-  const url = `/images/products/${hash}.webp`;
+  const url = `/images/products/${base}.webp`;
   converted.set(fileName, url);
   return url;
 }
 
 const built = [];
 for (const c of colors) {
-  built.push({ ...c, id: colorIds[colors.indexOf(c)], frontUrl: await convert(c.front), backUrl: await convert(c.back) });
+  const id = colorIds[colors.indexOf(c)];
+  built.push({ ...c, id, frontUrl: await convert(c.front, `${id}-front`), backUrl: await convert(c.back, `${id}-back`) });
 }
 
 // ---------- write catalog entry ----------

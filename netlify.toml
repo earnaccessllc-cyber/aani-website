@@ -21,6 +21,154 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# Product photos were renamed (2026-12-30) to descriptive names for Google Images
+# and AI search. Keep the old photo URLs working so indexed images pass on.
+[[redirects]]
+  from = "/images/products/b3f81a0e7-v3.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-noir-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/ba589baef-v5.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-noir-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/trellara-tan-front-v2.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-cognac-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/trellara-tan-back-v6.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-cognac-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/2d7b5e904-v2.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-emerald-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/trellara-emerald-back-v2.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-emerald-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/c91e4f7a2-v2.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-fog-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/d9e08b3f6-v3.webp"
+  to = "/images/products/aani-trellara-portfolio-clutch-fog-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/e4c81a7f9.webp"
+  to = "/images/products/aani-liscio-clutch-noir-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/f9d26b0c5.webp"
+  to = "/images/products/aani-liscio-clutch-noir-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/c5d94ab37-s1.webp"
+  to = "/images/products/aani-liscio-clutch-cognac-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/d3a60e8c4-s1.webp"
+  to = "/images/products/aani-liscio-clutch-cognac-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/fog-front-v2.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-fog-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/fog-back-v2.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-fog-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/fog-bottom-v2.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-fog-bottom.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/44d543912-s1.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-tan-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/tan-back-v2.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-tan-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/tan-bottom-v2.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-tan-bottom.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/9ce31363d-s1.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-black-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/0b8b00c9f-s1.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-black-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/030426e21.webp"
+  to = "/images/products/aani-trivette-clutch-vienna-black-bottom.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/emerald-front-s1.webp"
+  to = "/images/products/aani-trivette-clutch-emerald-front.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/trivette-emerald-back-v2.webp"
+  to = "/images/products/aani-trivette-clutch-emerald-back.webp"
+  status = 301
+
+[[redirects]]
+  from = "/images/products/trivette-emerald-bottom-v2.webp"
+  to = "/images/products/aani-trivette-clutch-emerald-bottom.webp"
+  status = 301
+
+# Lifestyle photos were renamed too (2026-12-30).
+[[redirects]]
+  from = "/hero-3.jpg"
+  to = "/aani-trivette-clutch-vienna-black-woven-leather.jpg"
+  status = 301
+
+[[redirects]]
+  from = "/atelier-clutch-wall.jpg"
+  to = "/aani-trivette-clutch-vienna-tan-woven-leather.jpg"
+  status = 301
+
+[[redirects]]
+  from = "/woven-clutch-denim-v3.jpg"
+  to = "/aani-trivette-clutch-vienna-fog-woven-leather.jpg"
+  status = 301
+
+[[redirects]]
+  from = "/images/fog-gloves-lifestyle-wide.webp"
+  to = "/images/aani-trellara-portfolio-clutch-fog-woven-leather.webp"
+  status = 301
+
+[[redirects]]
+  from = "/craft-leather-strips-v2.jpg"
+  to = "/aani-hand-cut-leather-strips-trellara-weave.jpg"
+  status = 301
+
 # Liscio's green colorway was renamed from Emerald to Winter Green; keep the old link working.
 [[redirects]]
   from = "/collection/liscio/emerald"

@@ -13,7 +13,7 @@ export default function LineCard({ line, index, onClick }) {
       <div className="relative aspect-[3/4] overflow-hidden mb-5 bg-[#ebebeb]">
         <img
           src={line.heroImage}
-          alt={line.name}
+          alt={`AANI ${line.name}${line.photoDescription ? `, ${line.photoDescription}` : ""}`}
           className="w-full h-full object-contain transition-transform duration-700"
           style={{ transform: "scale(1)", transition: "transform 700ms ease" }}
           onMouseEnter={e => e.currentTarget.style.transform = "scale(1.03)"}

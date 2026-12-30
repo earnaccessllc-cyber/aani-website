@@ -10,8 +10,8 @@ export default function ImageBreak() {
         className="block relative aspect-[4/5] md:aspect-[16/8] overflow-hidden"
       >
         <img
-          src="/atelier-clutch-wall.jpg"
-          alt="Model carrying a woven Trivette leather clutch"
+          src="/aani-trivette-clutch-vienna-tan-woven-leather.jpg"
+          alt="Model carrying the AANI Trivette Clutch in Vienna Tan, a hand-woven leather flap clutch with a dome button"
           className="w-full h-full object-cover"
           loading="lazy"
           decoding="async"

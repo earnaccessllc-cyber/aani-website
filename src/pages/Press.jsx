@@ -31,12 +31,12 @@ const FACTS = [
 ];
 
 const IMAGES = [
-  { src: "/atelier-clutch-wall.jpg", alt: "AANI clutches in the atelier" },
-  { src: "/craft-leather-strips-v2.jpg", alt: "Calfskin strips prepared for the Trellara weave" },
-  { src: "/woven-clutch-denim-v3.jpg", alt: "The AANI Trellara woven clutch" },
-  { src: "/images/products/b3f81a0e7-v3.webp", alt: "Trellara Portfolio Clutch in Noir" },
-  { src: "/images/products/c91e4f7a2-v2.webp", alt: "Trellara Portfolio Clutch in Fog" },
-  { src: "/images/products/e4c81a7f9.webp", alt: "Liscio Clutch in Noir" },
+  { src: "/aani-trivette-clutch-vienna-tan-woven-leather.jpg", alt: "Model carrying the AANI Trivette Clutch in Vienna Tan, a hand-woven leather flap clutch" },
+  { src: "/aani-hand-cut-leather-strips-trellara-weave.jpg", alt: "Hand-cut leather strips measured for the AANI Trellara weave" },
+  { src: "/aani-trivette-clutch-vienna-fog-woven-leather.jpg", alt: "Model carrying the AANI Trivette Clutch in Vienna Fog, a hand-woven leather flap clutch" },
+  { src: "/images/products/aani-trellara-portfolio-clutch-noir-front.webp", alt: "AANI Trellara Portfolio Clutch in Noir, black hand-woven leather with three button pockets" },
+  { src: "/images/products/aani-trellara-portfolio-clutch-fog-front.webp", alt: "AANI Trellara Portfolio Clutch in Fog, grey-blue hand-woven leather with three button pockets" },
+  { src: "/images/products/aani-liscio-clutch-noir-front.webp", alt: "AANI Liscio Clutch in Noir, black pebbled leather with three button pockets" },
 ];
 
 export default function Press() {

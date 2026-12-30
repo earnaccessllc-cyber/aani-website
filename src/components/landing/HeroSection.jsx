@@ -1,11 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-// Self-hosted from /public. /public filenames aren't content-hashed the way
-// Vite's bundled assets are, and they carry a week-long Cache-Control (see
-// netlify.toml), so the name is numbered: bump it when the photo is replaced
-// (and in index.html's preload) rather than reusing a name.
-const HERO_IMAGE = "/hero-3.jpg"; // 2576x1419, ~230 KB
+// Self-hosted from /public. The file name describes the bag for Google Images
+// and AI search. /public filenames aren't content-hashed the way Vite's bundled
+// assets are, so give a replacement photo a new name (and update index.html's
+// preload) rather than reusing this one.
+const HERO_IMAGE = "/aani-trivette-clutch-vienna-black-woven-leather.jpg"; // 2576x1419, ~230 KB
 
 // The logo on the wall must stay uncropped, so pick the cut that fits the screen shape.
 function heroVideo() {
@@ -27,7 +27,7 @@ export default function HeroSection() {
         <video
           src={heroVideo()}
           poster={HERO_IMAGE}
-          aria-label="Model walking with the AANI woven leather clutch"
+          aria-label="Model walking with the AANI Trivette Clutch in Vienna Black, a hand-woven leather flap clutch"
           autoPlay
           muted
           loop

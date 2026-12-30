@@ -20,19 +20,21 @@ const ALL_LINES = [
     category: "woven",
     name: "Trellara Portfolio Clutch",
     subtitle: "Woven Leather",
+    // Describes the bag in photo alt text, the image sitemap and llms.txt.
+    photoDescription: "hand-woven leather portfolio clutch with three button pockets",
     material: "Hand-woven calfskin, trellara technique",
     description:
       "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding. Measures 19.5 in wide and 10.5 in high.",
     price: 248,
     heroImage:
-      "/images/products/2d7b5e904-v2.webp",
+      "/images/products/aani-trellara-portfolio-clutch-emerald-front.webp",
     colorways: [
       {
         id: "noir",
         label: "Noir",
         swatch: "#1a1a1a",
-        front: "/images/products/b3f81a0e7-v3.webp",
-        back:  "/images/products/ba589baef-v5.webp",
+        front: "/images/products/aani-trellara-portfolio-clutch-noir-front.webp",
+        back:  "/images/products/aani-trellara-portfolio-clutch-noir-back.webp",
       },
       {
         id: "espresso",
@@ -46,22 +48,22 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/trellara-tan-front-v2.webp",
-        back:  "/images/products/trellara-tan-back-v6.webp",
+        front: "/images/products/aani-trellara-portfolio-clutch-cognac-front.webp",
+        back:  "/images/products/aani-trellara-portfolio-clutch-cognac-back.webp",
       },
       {
         id: "emerald",
         label: "Emerald",
         swatch: "#3f7a45",
-        front: "/images/products/2d7b5e904-v2.webp",
-        back:  "/images/products/trellara-emerald-back-v2.webp",
+        front: "/images/products/aani-trellara-portfolio-clutch-emerald-front.webp",
+        back:  "/images/products/aani-trellara-portfolio-clutch-emerald-back.webp",
       },
       {
         id: "stone",
         label: "Fog",
         swatch: "#8a9fa3",
-        front: "/images/products/c91e4f7a2-v2.webp",
-        back:  "/images/products/d9e08b3f6-v3.webp",
+        front: "/images/products/aani-trellara-portfolio-clutch-fog-front.webp",
+        back:  "/images/products/aani-trellara-portfolio-clutch-fog-back.webp",
       },
       {
         id: "cobalt",
@@ -86,19 +88,20 @@ const ALL_LINES = [
     category: "smooth",
     name: "Liscio Clutch",
     subtitle: "Pebbled Leather",
+    photoDescription: "pebbled leather clutch with three button pockets",
     material: "Full-grain pebbled calfskin",
     description:
       "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and three button pockets let the material speak for itself.",
     price: 198,
     heroImage:
-      "/images/products/e4c81a7f9.webp",
+      "/images/products/aani-liscio-clutch-noir-front.webp",
     colorways: [
       {
         id: "noir",
         label: "Noir",
         swatch: "#1a1a1a",
-        front: "/images/products/e4c81a7f9.webp",
-        back:  "/images/products/f9d26b0c5.webp",
+        front: "/images/products/aani-liscio-clutch-noir-front.webp",
+        back:  "/images/products/aani-liscio-clutch-noir-back.webp",
       },
       {
         id: "espresso",
@@ -112,8 +115,8 @@ const ALL_LINES = [
         id: "cognac",
         label: "Cognac",
         swatch: "#b5763a",
-        front: "/images/products/c5d94ab37-s1.webp",
-        back:  "/images/products/d3a60e8c4-s1.webp",
+        front: "/images/products/aani-liscio-clutch-cognac-front.webp",
+        back:  "/images/products/aani-liscio-clutch-cognac-back.webp",
       },
       {
         id: "winter-green",
@@ -138,20 +141,21 @@ const ALL_LINES = [
     category: "woven",
     name: "Trivette Clutch",
     subtitle: "Woven Leather",
+    photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
     material: "Hand-woven leather, trellara technique",
     description:
       "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark. Measures 17.5 in wide, 6 in high and 5 in deep.",
     price: 348,
     heroImage:
-      "/images/products/fog-front-v2.webp",
+      "/images/products/aani-trivette-clutch-vienna-fog-front.webp",
     colorways: [
       {
         id: "fog",
         label: "Vienna Fog",
         swatch: "#819298",
-        front: "/images/products/fog-front-v2.webp",
-      back: "/images/products/fog-back-v2.webp",
-      bottom: "/images/products/fog-bottom-v2.webp",
+        front: "/images/products/aani-trivette-clutch-vienna-fog-front.webp",
+      back: "/images/products/aani-trivette-clutch-vienna-fog-back.webp",
+      bottom: "/images/products/aani-trivette-clutch-vienna-fog-bottom.webp",
       },
       {
         id: "cobalt-blue",
@@ -166,9 +170,9 @@ const ALL_LINES = [
         id: "vienna-tan",
         label: "Vienna Tan",
         swatch: "#844f34",
-        front: "/images/products/44d543912-s1.webp",
-      back: "/images/products/tan-back-v2.webp",
-      bottom: "/images/products/tan-bottom-v2.webp",
+        front: "/images/products/aani-trivette-clutch-vienna-tan-front.webp",
+      back: "/images/products/aani-trivette-clutch-vienna-tan-back.webp",
+      bottom: "/images/products/aani-trivette-clutch-vienna-tan-bottom.webp",
       },
       {
         id: "vienna-navy",
@@ -201,17 +205,17 @@ const ALL_LINES = [
         id: "vienna-black",
         label: "Vienna Black",
         swatch: "#1c1c1e",
-        front: "/images/products/9ce31363d-s1.webp",
-      back: "/images/products/0b8b00c9f-s1.webp",
-      bottom: "/images/products/030426e21.webp",
+        front: "/images/products/aani-trivette-clutch-vienna-black-front.webp",
+      back: "/images/products/aani-trivette-clutch-vienna-black-back.webp",
+      bottom: "/images/products/aani-trivette-clutch-vienna-black-bottom.webp",
       },
       {
         id: "emerald",
         label: "Emerald",
         swatch: "#218f68",
-        front: "/images/products/emerald-front-s1.webp",
-        back: "/images/products/trivette-emerald-back-v2.webp",
-        bottom: "/images/products/trivette-emerald-bottom-v2.webp",
+        front: "/images/products/aani-trivette-clutch-emerald-front.webp",
+        back: "/images/products/aani-trivette-clutch-emerald-back.webp",
+        bottom: "/images/products/aani-trivette-clutch-emerald-bottom.webp",
       },
       {
         id: "winter-green",
@@ -231,3 +235,22 @@ export const COLLECTION_LINES = ALL_LINES.filter((line) => !line.hidden).map((li
   ...line,
   colorways: line.colorways.filter((cw) => !cw.hidden),
 }));
+
+// Product photos, in display order, with descriptive alt text. The site, the
+// Product structured data, the image sitemap and llms.txt all read this, so a
+// photo's description stays the same everywhere Google and AI search see it.
+const VIEW_TEXT = { front: "front view", back: "back view", bottom: "underside view" };
+export const PHOTO_VIEWS = ["front", "back", "bottom"];
+
+export function photoAlt(line, colorway, view = "front") {
+  const desc = line.photoDescription ? `, ${line.photoDescription}` : "";
+  return `AANI ${line.name} in ${colorway.label}${desc}, ${VIEW_TEXT[view] || view}`;
+}
+
+export function productPhotos(line, colorway) {
+  return PHOTO_VIEWS.filter((view) => colorway[view]).map((view) => ({
+    view,
+    src: colorway[view],
+    alt: photoAlt(line, colorway, view),
+  }));
+}

@@ -4,7 +4,7 @@ import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
 import LineDetail from "@/components/collection/LineDetail";
 import { useCollectionLines } from "@/lib/useCollectionLines";
-import { PREORDER, SHIP_DATE_ISO } from "@/lib/collectionData";
+import { PREORDER, SHIP_DATE_ISO, productPhotos } from "@/lib/collectionData";
 import PageNotFound from "@/lib/PageNotFound";
 import SEO, { SITE_URL, canonicalUrl } from "@/components/SEO";
 
@@ -34,7 +34,12 @@ export default function Product() {
       "@type": "Product",
       name: title,
       description: `${line.description} ${line.material}.`,
-      image: [colorway.front, colorway.back].filter(Boolean).map(absoluteUrl),
+      image: productPhotos(line, colorway).map((photo) => ({
+        "@type": "ImageObject",
+        contentUrl: absoluteUrl(photo.src),
+        url: absoluteUrl(photo.src),
+        caption: photo.alt,
+      })),
       sku: `${line.id}-${colorway.id}`,
       color: colorway.label,
       material: "Leather",

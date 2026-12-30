@@ -50,7 +50,7 @@ export default function Home() {
         >
           <video
             src="/videos/fog-gloves-tilt.mp4"
-            poster="/images/fog-gloves-lifestyle-wide.webp"
+            poster="/images/aani-trellara-portfolio-clutch-fog-woven-leather.webp"
             aria-label="Gloved hands holding the woven Trellara Portfolio Clutch in Fog"
             width={1600}
             height={1194}

@@ -5,9 +5,9 @@ import { ArrowLeft } from "lucide-react";
 import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
 import { useCollectionLines } from "@/lib/useCollectionLines";
-import SEO from "@/components/SEO";
+import SEO, { SITE_URL, canonicalUrl } from "@/components/SEO";
 import PreorderTag from "@/components/PreorderTag";
-import { PREORDER } from "@/lib/collectionData";
+import { PREORDER, photoAlt } from "@/lib/collectionData";
 
 function ColorwayCard({ line, colorway, index }) {
   return (
@@ -21,7 +21,7 @@ function ColorwayCard({ line, colorway, index }) {
       <div className="relative aspect-[3/4] overflow-hidden mb-4 bg-[#ebebeb]">
         <img
           src={colorway.front}
-          alt={`${line.name} in ${colorway.label}`}
+          alt={photoAlt(line, colorway)}
           className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
           loading="eager"
           decoding="async"
@@ -55,6 +55,18 @@ export default function Collection() {
         title="The Collection"
         description="Explore the AANI capsule collection — leather clutches and handbags, woven and pebbled, released in strictly limited monthly runs."
         path="/collection"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "AANI collection",
+          itemListElement: lines.flatMap((line) => line.colorways.map((colorway) => ({ line, colorway }))).map(({ line, colorway }, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: `${line.name} in ${colorway.label}`,
+            url: canonicalUrl(`/collection/${line.id}/${colorway.id}`),
+            image: `${SITE_URL}${colorway.front}`,
+          })),
+        }}
       />
       <Navbar />
 
