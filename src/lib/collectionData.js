@@ -163,7 +163,7 @@ const ALL_LINES = [
       "Size: 17.5 in wide x 6 in high x 5 in deep",
       "Hand-woven leather in the Trellara weave, woven inside the flap too",
       "Leather piping around the flap",
-      "Leather-lined zip pocket with debossed AANI mark",
+      "Leather-lined zip pocket",
     ],
     price: 348,
     heroImage:
