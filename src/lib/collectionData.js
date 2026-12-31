@@ -22,12 +22,12 @@ const ALL_LINES = [
     subtitle: "Woven Leather",
     // Describes the bag in photo alt text, the image sitemap and llms.txt.
     photoDescription: "hand-woven leather portfolio clutch with three button pockets",
-    material: "Hand-woven calfskin, trellara technique",
+    material: "Hand-woven calfskin, Trellara weave",
     description:
-      "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch is made with meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
+      "Constructed entirely by hand using the signature Trellara weave, each portfolio clutch is made with meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
     details: [
       "Size: 19.5 in wide x 10.5 in high",
-      "Hand-woven calfskin in the trellara technique",
+      "Hand-woven calfskin in the Trellara weave",
       "3 pockets accessorized with leather-covered dome buttons",
       "Large front pocket",
       "Interior pocket, interior zip pocket and slip pockets",
@@ -156,12 +156,12 @@ const ALL_LINES = [
     name: "Trivette Clutch",
     subtitle: "Woven Leather",
     photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
-    material: "Hand-woven leather, trellara technique",
+    material: "Hand-woven leather, Trellara weave",
     description:
-      "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
+      "A hand-woven flap clutch in the signature Trellara weave. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
     details: [
       "Size: 17.5 in wide x 6 in high x 5 in deep",
-      "Hand-woven leather in the trellara technique, woven inside the flap too",
+      "Hand-woven leather in the Trellara weave, woven inside the flap too",
       "Leather piping around the flap",
       "Oversized leather-covered dome button; lift the bottom of the flap to open",
       "Leather-lined zip pocket with debossed AANI mark",
