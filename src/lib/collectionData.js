@@ -24,13 +24,13 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather portfolio clutch with three button pockets",
     material: "Hand-woven calfskin, Trellara weave",
     description:
-      "Constructed entirely by hand using the signature Trellara weave, each portfolio clutch is made with meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
+      "Woven by hand in our signature Trellara weave, this clutch has a rich texture and a soft, relaxed shape that still holds its form. Three button pockets keep your essentials within reach.",
     details: [
-      "Size: 19.5 in wide x 10.5 in high",
-      "Hand-woven calfskin in the Trellara weave",
-      "3 pockets accessorized with leather-covered dome buttons",
+      "19.5\" wide x 10.5\" high",
+      "Soft calfskin, woven by hand",
+      "Three front pockets with leather-covered buttons",
       "Large front pocket",
-      "Interior pocket, interior zip pocket and slip pockets",
+      "Inside: a zip pocket and 2 slip pockets",
     ],
     price: 248,
     heroImage:
@@ -98,13 +98,12 @@ const ALL_LINES = [
     photoDescription: "pebbled leather clutch with three button pockets",
     material: "Full-grain pebbled calfskin",
     description:
-      "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and three button pockets let the material speak for itself.",
+      "Soft pebbled leather with a matte finish, in a clean shape that goes from day to evening. Three button pockets keep your essentials within reach.",
     details: [
       "Full-grain pebbled calfskin",
-      "Soft matte finish",
-      "3 pockets accessorized with leather-covered dome buttons",
+      "Three front pockets with leather-covered buttons",
       "Large front pocket",
-      "Interior pocket, interior zip pocket and slip pockets",
+      "Inside: a zip pocket and 2 slip pockets",
     ],
     price: 198,
     heroImage:
@@ -158,12 +157,11 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
     material: "Hand-woven leather, Trellara weave",
     description:
-      "A hand-woven flap clutch in the signature Trellara weave. Soft leather piping frames the flap. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
+      "A long, elegant flap clutch, hand-woven in our signature Trellara weave and framed with a soft leather edge. Inside, a zip pocket keeps your valuables secure.",
     details: [
-      "Size: 17.5 in wide x 6 in high x 5 in deep",
-      "Hand-woven leather in the Trellara weave",
-      "Leather piping around the flap",
-      "Leather-lined zip pocket",
+      "17.5\" wide x 6\" high x 5\" deep",
+      "Hand-woven leather",
+      "Interior: Leather-lined zip pocket",
     ],
     price: 348,
     heroImage:
