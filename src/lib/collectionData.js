@@ -158,7 +158,7 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
     material: "Hand-woven leather, Trellara weave",
     description:
-      "A hand-woven flap clutch in the signature Trellara weave. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
+      "A hand-woven flap clutch in the signature Trellara weave. Soft leather piping frames the flap. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
     details: [
       "Size: 17.5 in wide x 6 in high x 5 in deep",
       "Hand-woven leather in the Trellara weave, woven inside the flap too",
