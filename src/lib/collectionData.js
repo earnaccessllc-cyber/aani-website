@@ -161,7 +161,7 @@ const ALL_LINES = [
       "A hand-woven flap clutch in the signature Trellara weave. Soft leather piping frames the flap. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
     details: [
       "Size: 17.5 in wide x 6 in high x 5 in deep",
-      "Hand-woven leather in the Trellara weave, woven inside the flap too",
+      "Hand-woven leather in the Trellara weave",
       "Leather piping around the flap",
       "Leather-lined zip pocket",
     ],
