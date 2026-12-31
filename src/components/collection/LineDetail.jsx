@@ -236,14 +236,19 @@ export default function LineDetail({ line, initialColorwayId, onBack, onColorway
             </div>
 
             {/* Description */}
-            <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-8 max-w-sm">
-              {line.description}
-            </p>
-
-            {/* Material */}
-            <p className="font-sans text-xs tracking-widest uppercase text-muted-foreground mb-8">
-              Material — <span className="text-foreground normal-case tracking-normal">{line.material}</span>
-            </p>
+            <div className="mb-8 max-w-sm">
+              <h2 className="font-sans text-xs tracking-widest uppercase text-foreground mb-3">
+                Description
+              </h2>
+              <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-4">
+                {line.description}
+              </p>
+              <ul className="list-disc pl-4 space-y-1 font-sans text-sm leading-relaxed text-muted-foreground">
+                {line.details.map((d) => (
+                  <li key={d}>{d}</li>
+                ))}
+              </ul>
+            </div>
 
             {/* Price */}
             <p className="font-sans text-2xl font-light text-foreground mb-8">

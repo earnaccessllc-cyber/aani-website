@@ -24,7 +24,14 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather portfolio clutch with three button pockets",
     material: "Hand-woven calfskin, trellara technique",
     description:
-      "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch requires between 48 and 72 hours of meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding. Measures 19.5 in wide and 10.5 in high.",
+      "Constructed entirely by hand using the signature trellara weaving technique, each portfolio clutch is made with meticulous handwork. The supple calfskin strips are woven by hand, creating a structure that is simultaneously architectural and yielding.",
+    details: [
+      "Size: 19.5 in wide x 10.5 in high",
+      "Hand-woven calfskin in the trellara technique",
+      "3 pockets accessorized with leather-covered dome buttons",
+      "Large front pocket",
+      "Interior pocket, interior zip pocket and slip pockets",
+    ],
     price: 248,
     heroImage:
       "/images/products/aani-trellara-portfolio-clutch-emerald-front.webp",
@@ -92,6 +99,13 @@ const ALL_LINES = [
     material: "Full-grain pebbled calfskin",
     description:
       "The Liscio presents the purest expression of the leather itself — full-grain calfskin with a natural pebbled grain and a soft matte finish. Its clean lines and three button pockets let the material speak for itself.",
+    details: [
+      "Full-grain pebbled calfskin",
+      "Soft matte finish",
+      "3 pockets accessorized with leather-covered dome buttons",
+      "Large front pocket",
+      "Interior pocket, interior zip pocket and slip pockets",
+    ],
     price: 198,
     heroImage:
       "/images/products/aani-liscio-clutch-noir-front.webp",
@@ -144,7 +158,14 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
     material: "Hand-woven leather, trellara technique",
     description:
-      "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark. Measures 17.5 in wide, 6 in high and 5 in deep.",
+      "A hand-woven flap clutch in the signature trellara technique. Soft leather piping frames the flap, which closes over an oversized leather-covered dome button. Inside, a leather-lined zip pocket carries the debossed AANI mark.",
+    details: [
+      "Size: 17.5 in wide x 6 in high x 5 in deep",
+      "Hand-woven leather in the trellara technique, woven inside the flap too",
+      "Leather piping around the flap",
+      "Oversized leather-covered dome button; lift the bottom of the flap to open",
+      "Leather-lined zip pocket with debossed AANI mark",
+    ],
     price: 348,
     heroImage:
       "/images/products/aani-trivette-clutch-vienna-fog-front.webp",

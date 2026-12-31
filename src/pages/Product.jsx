@@ -33,7 +33,7 @@ export default function Product() {
       "@context": "https://schema.org",
       "@type": "Product",
       name: title,
-      description: `${line.description} ${line.material}.`,
+      description: `${line.description} ${line.details.join(". ")}.`,
       image: productPhotos(line, colorway).map((photo) => ({
         "@type": "ImageObject",
         contentUrl: absoluteUrl(photo.src),
