@@ -157,7 +157,7 @@ const ALL_LINES = [
     photoDescription: "hand-woven leather flap clutch with a leather-covered dome button",
     material: "Hand-woven leather, Trellara weave",
     description:
-      "An elongated, oversized flap clutch, hand-woven in our signature Trellara weave and framed with a soft leather edge. Inside, a zip pocket keeps your valuables secure.",
+      "An elongated, oversized flap clutch, hand-woven in our signature Trellara weave and framed with a soft leather edge.",
     details: [
       "17.5\" wide x 6\" high x 5\" deep",
       "Hand-woven leather",
