@@ -28,7 +28,7 @@ export default function About() {
           <p>Handbags and accessories crafted to live between a quiet place and a statement piece.</p>
           <p>Clean silhouettes, oversized shapes and striking details.</p>
           <p>For the woman who knows her worth, knows her style and knows her signature.</p>
-          <img src="/aani-wordmark-exterior.png" alt="AANI" width="600" height="183" className="block h-6 md:h-7 w-auto mx-auto !mt-12 dark:invert" />
+          <img src="/aani-metier-logo.png" alt="AANI Métier" width="800" height="315" className="block h-14 md:h-16 w-auto mx-auto !mt-12 dark:invert" />
         </div>
         <Link
           to="/collection"
