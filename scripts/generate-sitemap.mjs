@@ -24,6 +24,7 @@ const STATIC_PAGES = [
   { path: "/", changefreq: "weekly", priority: "1.0", images: [HERO, TRELLARA_FOG_LIFESTYLE, TAN_LIFESTYLE] },
   { path: "/collection", changefreq: "weekly", priority: "0.9", images: fronts },
   { path: "/metier", changefreq: "monthly", priority: "0.6", images: [LEATHER_STRIPS] },
+  { path: "/about", changefreq: "monthly", priority: "0.6" },
   { path: "/atelier", changefreq: "monthly", priority: "0.6" },
   { path: "/stockists", changefreq: "monthly", priority: "0.5" },
   { path: "/press", changefreq: "monthly", priority: "0.5", images: [TAN_LIFESTYLE, LEATHER_STRIPS, FOG_LIFESTYLE] },

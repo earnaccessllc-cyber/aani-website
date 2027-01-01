@@ -18,6 +18,7 @@ const STATIC_ROUTES = [
   "/",
   "/collection",
   "/metier",
+  "/about",
   "/atelier",
   "/stockists",
   "/press",

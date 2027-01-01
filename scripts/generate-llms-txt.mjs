@@ -41,6 +41,7 @@ for (const line of COLLECTION_LINES) {
 lines.push(
   "## About",
   "",
+  `- [About Us](${url("/about")}): who AANI is`,
   `- [Métier](${url("/metier")}): how each piece is made by hand, materials and craft`,
   `- [Atelier](${url("/atelier")}): the AANI Métier atelier and its makers`,
   `- [Stockists](${url("/stockists")}): where to buy AANI Métier pieces`,

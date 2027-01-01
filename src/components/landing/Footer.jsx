@@ -19,6 +19,7 @@ export default function Footer() {
             <div className="space-y-3">
               {[
                 { label: "Collection", path: "/collection" },
+                { label: "About Us", path: "/about" },
                 { label: "Métier", path: "/metier" },
                 { label: "Atelier", path: "/atelier" },
                 { label: "Stockists", path: "/stockists" },
