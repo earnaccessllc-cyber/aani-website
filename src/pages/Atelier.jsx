@@ -37,10 +37,10 @@ export default function Atelier() {
               Made slowly.<br /><span className="italic">Made by hand.</span>
             </motion.h2>
             <motion.p variants={fadeUp} custom={2} className="font-sans text-sm leading-relaxed text-muted-foreground mb-6">
-              Every AANI piece is made by hand in our atelier from premium leather. Each bag is made from start to finish by hand — no assembly line, no shortcuts.
+              We never mass-produce. We take our time and perfect every detail, so the piece that reaches you is nothing short of exquisite.
             </motion.p>
-            <motion.p variants={fadeUp} custom={3} className="font-sans text-sm leading-relaxed text-muted-foreground">
-              For our woven Trellara styles, a single piece takes between 48 and 72 hours of weaving. That time is not a cost we try to reduce — it is what makes each piece worth keeping.
+            <motion.p variants={fadeUp} custom={2} className="font-sans text-sm leading-relaxed text-muted-foreground mb-6">
+              Every AANI piece is made by hand in our atelier from premium leather. Each bag is made from start to finish by hand — no assembly line, no shortcuts.
             </motion.p>
           </motion.div>
         </div>
